@@ -1,8 +1,8 @@
-:HL["/ecomaf-demo/_next/static/chunks/3nyfsimc_46p9.css","style"]
+:HL["/ecomaf-demo/_next/static/chunks/1teplhn5a2rks.css","style"]
 :HL["/ecomaf-demo/_next/static/media/golos-s.p.1c68d1eanooia.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/ecomaf-demo/_next/static/chunks/3te_wua7-jpnl.css","style"]
+:HL["/ecomaf-demo/_next/static/chunks/3whtp3jlnkzmt.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"ep-101","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"category","t":"d","k":"trotuary","s":[]},"h":393312,"c":"$Q3"}]]
 1:[["children",{"s":"catalog","h":262208,"c":"$Q2"}]]
-0:{"b":"m6IPcntWng6XoKsiF5_86","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"spp_x5ZLeehWKoRPjxg19","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
